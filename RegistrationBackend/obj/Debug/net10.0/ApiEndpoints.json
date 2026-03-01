@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "Registration.Controllers.RegistrationController",
+    "Method": "Post",
+    "RelativePath": "Registration",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "user",
+        "Type": "Registration.Models.User",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

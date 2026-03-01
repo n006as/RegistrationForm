@@ -1,0 +1,6 @@
+@Registration_HostAddress = http://localhost:5074
+
+POST {{Registration_HostAddress}}/registration
+Accept: application/json
+
+###
