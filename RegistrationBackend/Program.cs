@@ -1,4 +1,4 @@
-using Registration.Models;
+using Registration.Models; //юзинг не используется, не принципиально сейчас, но в реальных проектах лучше следить за таким, чтобы не замусоривать файлы)
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -15,7 +15,7 @@ builder.Services.AddCors(options =>
                   )
                   .AllowAnyMethod()
                   .AllowAnyHeader()
-                  .AllowCredentials();
+                  .AllowCredentials(); //сомневаюсь что сейчас это нужно и используется)
         });
 });
 
@@ -33,8 +33,10 @@ app.UseHttpsRedirection();
 
 app.UseCors("AllowAngularApp");
 
-app.UseAuthorization();
+app.UseAuthorization(); //сомневаюсь что сейчас это нужно и используется)
 
 app.MapControllers();
 
 app.Run();
+
+//советую еще сваггер добавить, это прям маст хев практически всегда, и для разработчиков, и для тестировщиков, например у нас тестировщики точно сваггером пользуются когда автотесты пишут)
