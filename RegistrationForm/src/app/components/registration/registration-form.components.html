@@ -1,0 +1,23 @@
+<body>
+    <form class="form">
+        <h1>Привет!</h1>
+        <img src="https://img.freepik.com/premium-photo/purple-blue-wave-logo-with-white-background_1213951-34075.jpg?semt=ais_hybrid&w=740"
+            alt="logo">
+        <div class="form-field">
+            <div> <label>Имя:</label> </div>
+            <div><input [(ngModel)]="name" type="text" placeholder="Имя" /> </div>
+        </div>
+
+        <div class="form-field">
+            <div> <label>Email:</label> </div>
+            <div> <input [(ngModel)]="email" type="email" placeholder="user@gmail.com" /> </div>
+        </div>
+
+        <div class="form-field">
+            <div> <label>Пароль:</label> </div>
+            <div> <input [(ngModel)]="password" type="password" placeholder="Минимум 8 символов" /> </div>
+        </div>
+        <div> <label class="label-errors">{{message}}</label> </div>
+        <div> <button (click)="register()">Продолжить</button></div>
+    </form>
+</body>
