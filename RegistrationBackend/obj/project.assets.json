@@ -8,24 +8,19 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\КРАСАТУЛЕЧКА\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\alexi\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\CSharp\\Registration\\RegistrationBackend\\Registration.csproj",
+      "projectUniqueName": "C:\\St\\RegistrationForm\\RegistrationBackend\\Registration.csproj",
       "projectName": "Registration",
-      "projectPath": "D:\\CSharp\\Registration\\RegistrationBackend\\Registration.csproj",
-      "packagesPath": "C:\\Users\\КРАСАТУЛЕЧКА\\.nuget\\packages\\",
-      "outputPath": "D:\\CSharp\\Registration\\RegistrationBackend\\obj\\",
+      "projectPath": "C:\\St\\RegistrationForm\\RegistrationBackend\\Registration.csproj",
+      "packagesPath": "C:\\Users\\alexi\\.nuget\\packages\\",
+      "outputPath": "C:\\St\\RegistrationForm\\RegistrationBackend\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\КРАСАТУЛЕЧКА\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Users\\alexi\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -33,7 +28,12 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\library-packs": {},
+        "C:\\TV\\trucalendar\\Shared\\TruVisibility.TruCalendar.Shared.ApiClient\\bin\\Debug": {},
+        "C:\\TV\\trucharge\\TruVisibility.TruCharge.Client\\bin\\Debug": {},
+        "C:\\TV\\truemailmarketing\\TruVisibility.EmailMarketing.Shared\\bin\\Debug": {},
+        "C:\\TV\\truemailmarketing\\Truvisibility.EmailMarketing.ApiClient\\bin\\Debug": {},
+        "C:\\TV\\trustorage\\TruVisibility.TruStorage.ApiClient\\bin\\Debug": {},
+        "C:\\TV\\trustorage\\TruVisibility.TruStorage.Shared\\bin\\Debug": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {

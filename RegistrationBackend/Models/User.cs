@@ -1,4 +1,4 @@
-﻿namespace Registration.Models
+﻿namespace Registration.Models // обсудим модели и сущности)
 {
     public class User
     {
